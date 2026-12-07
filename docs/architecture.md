@@ -1,0 +1,10 @@
+flowchart TD
+    A[Developer] --> B[GitHub Repository]
+    B -->|GitHub Webhook| C[Jenkins Server - AWS EC2]
+    C --> D[Checkout Source Code]
+    D --> E[Build Docker Image]
+    E --> F[SSH to Website Server]
+    F --> G[Website Server - AWS EC2]
+    G --> H[Docker Container]
+    H --> I[Nginx Web Server]
+    I --> J[Live Website - Port 80]

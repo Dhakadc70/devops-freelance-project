@@ -1,3 +1,7 @@
+
+
+
+
 # DevOps Freelance Project
 
 ## Project Overview
@@ -38,3 +42,6 @@ Successfully deployed and tested.
 
 ## Author
 DevOps Portfolio Project
+
+## Architecture Diagram
+see [Project Architecture](docs/architecture.md) for the deployment workflow.
