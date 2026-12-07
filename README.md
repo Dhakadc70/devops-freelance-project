@@ -45,3 +45,14 @@ DevOps Portfolio Project
 
 ## Architecture Diagram
 see [Project Architecture](docs/architecture.md) for the deployment workflow.
+
+## Project Screenshots
+
+### AWS EC2 Instances
+![AWS EC2](screenshots/aws-ec2-instances.png)
+
+### Jenkins Pipeline Success
+![Jenkins Success](screenshots/jenkins-pipeline-success.png)
+
+### Live Website
+![Live Website](screenshots/live-website.png)
